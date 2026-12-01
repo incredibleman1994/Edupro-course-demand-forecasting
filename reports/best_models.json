@@ -1,0 +1,47 @@
+{
+  "Course enrollments": {
+    "model": "Random Forest",
+    "RMSE": 13.026226435033957,
+    "R2": -0.10070077030639055,
+    "MAE": 10.677575426835146,
+    "baseline_RMSE": 12.738761742589057,
+    "baseline_R2": -0.05237369416426496,
+    "beats_baseline": false
+  },
+  "Course revenue (direct model)": {
+    "model": "Lasso",
+    "RMSE": 2209.064539798558,
+    "R2": 0.9923075274267944,
+    "MAE": 1109.2855274486067,
+    "baseline_RMSE": 25648.56168929238,
+    "baseline_R2": -0.036218114663503845,
+    "beats_baseline": true
+  },
+  "Category revenue (direct model)": {
+    "model": "Ridge",
+    "RMSE": 1974.4235341486678,
+    "R2": 0.9989992508898304,
+    "MAE": 1535.694897759692,
+    "baseline_RMSE": 68582.93003926324,
+    "baseline_R2": -0.027056687430683922,
+    "beats_baseline": true
+  },
+  "Course revenue (enrollments x price)": {
+    "model": "Random Forest",
+    "RMSE": 2146.256356030982,
+    "R2": 0.9927159377497488,
+    "MAE": 992.303783696899,
+    "baseline_RMSE": 2131.3808022750277,
+    "baseline_R2": 0.9928430716787957,
+    "beats_baseline": false
+  },
+  "Category revenue (enrollments x price)": {
+    "model": "Linear Regression",
+    "RMSE": 4034.2576974585563,
+    "R2": 0.996335583214012,
+    "MAE": 2906.5471806450482,
+    "baseline_RMSE": 4284.092781901696,
+    "baseline_R2": 0.9959920273500817,
+    "beats_baseline": true
+  }
+}

@@ -1,0 +1,85 @@
+Target,Model,Feature,Coefficient
+Enrollments,Ridge,CoursePrice,-1.135983755623588
+Enrollments,Ridge,CourseDuration,-2.1206052673037665
+Enrollments,Ridge,CourseRating,3.621590520827096
+Enrollments,Ridge,TeacherRating,0.35499499432663795
+Enrollments,Ridge,TeacherExperience,2.4083576123572725
+Enrollments,Ridge,ExpertiseMatch,-0.12234165648204207
+Enrollments,Ridge,SeniorShare,-2.5057794251649654
+Enrollments,Ridge,LevelCode,-1.035658538841692
+Enrollments,Ridge,IsPaid,-1.4685730923619522
+Enrollments,Ridge,CourseCategory_Artificial Intelligence,-0.5090941395313427
+Enrollments,Ridge,CourseCategory_Business,1.4751338846414372
+Enrollments,Ridge,CourseCategory_Cybersecurity,-1.0771816996134636
+Enrollments,Ridge,CourseCategory_Data Science,5.302993587015803
+Enrollments,Ridge,CourseCategory_Design,0.09682683213879605
+Enrollments,Ridge,CourseCategory_Digital Marketing,-2.831453977980096
+Enrollments,Ridge,CourseCategory_Finance,2.0329793854247082
+Enrollments,Ridge,CourseCategory_Machine Learning,-0.1218311433808219
+Enrollments,Ridge,CourseCategory_Marketing,-2.6829243371126936
+Enrollments,Ridge,CourseCategory_Programming,-2.092995447221489
+Enrollments,Ridge,CourseCategory_Project Management,-0.22500355181322698
+Enrollments,Ridge,CourseCategory_Web Development,0.6325506074323839
+Enrollments,Lasso,CoursePrice,-0.6967137769933932
+Enrollments,Lasso,CourseDuration,-2.3146099206331945
+Enrollments,Lasso,CourseRating,3.9020669095502374
+Enrollments,Lasso,TeacherRating,0.0
+Enrollments,Lasso,TeacherExperience,1.6048133077271065
+Enrollments,Lasso,ExpertiseMatch,-0.5297405761274606
+Enrollments,Lasso,SeniorShare,-2.3919337429135745
+Enrollments,Lasso,LevelCode,-0.6134816906358675
+Enrollments,Lasso,IsPaid,-1.7564271016559325
+Enrollments,Lasso,CourseCategory_Artificial Intelligence,-0.0
+Enrollments,Lasso,CourseCategory_Business,0.7059608394419487
+Enrollments,Lasso,CourseCategory_Cybersecurity,-0.0
+Enrollments,Lasso,CourseCategory_Data Science,12.857862866094365
+Enrollments,Lasso,CourseCategory_Design,0.0
+Enrollments,Lasso,CourseCategory_Digital Marketing,-4.711103944933255
+Enrollments,Lasso,CourseCategory_Finance,4.231306511643915
+Enrollments,Lasso,CourseCategory_Machine Learning,0.0
+Enrollments,Lasso,CourseCategory_Marketing,-4.226677688590698
+Enrollments,Lasso,CourseCategory_Programming,-1.9531956395518262
+Enrollments,Lasso,CourseCategory_Project Management,0.0
+Enrollments,Lasso,CourseCategory_Web Development,0.0
+Revenue,Ridge,CoursePrice,24968.468398567107
+Revenue,Ridge,CourseDuration,-213.52862213939787
+Revenue,Ridge,CourseRating,232.46210548608093
+Revenue,Ridge,TeacherRating,-383.70437117715846
+Revenue,Ridge,TeacherExperience,-616.2354431599182
+Revenue,Ridge,ExpertiseMatch,-640.1604629494242
+Revenue,Ridge,SeniorShare,-410.26688676804184
+Revenue,Ridge,LevelCode,-447.35067697516007
+Revenue,Ridge,IsPaid,208.88929708219737
+Revenue,Ridge,CourseCategory_Artificial Intelligence,-1647.1474356278434
+Revenue,Ridge,CourseCategory_Business,-88.97208699605108
+Revenue,Ridge,CourseCategory_Cybersecurity,-443.2859515549845
+Revenue,Ridge,CourseCategory_Data Science,2183.190314729034
+Revenue,Ridge,CourseCategory_Design,-108.48918225163658
+Revenue,Ridge,CourseCategory_Digital Marketing,-1953.8463511553045
+Revenue,Ridge,CourseCategory_Finance,723.6426575314283
+Revenue,Ridge,CourseCategory_Machine Learning,287.95290875176966
+Revenue,Ridge,CourseCategory_Marketing,481.48345067381115
+Revenue,Ridge,CourseCategory_Programming,-169.39584623752293
+Revenue,Ridge,CourseCategory_Project Management,1427.4324558259204
+Revenue,Ridge,CourseCategory_Web Development,-692.5649336886868
+Revenue,Lasso,CoursePrice,24909.60244944597
+Revenue,Lasso,CourseDuration,-0.0
+Revenue,Lasso,CourseRating,120.44989477550351
+Revenue,Lasso,TeacherRating,-0.0
+Revenue,Lasso,TeacherExperience,-0.0
+Revenue,Lasso,ExpertiseMatch,-0.0
+Revenue,Lasso,SeniorShare,0.0
+Revenue,Lasso,LevelCode,-82.98920560748945
+Revenue,Lasso,IsPaid,-0.0
+Revenue,Lasso,CourseCategory_Artificial Intelligence,-0.0
+Revenue,Lasso,CourseCategory_Business,0.0
+Revenue,Lasso,CourseCategory_Cybersecurity,-0.0
+Revenue,Lasso,CourseCategory_Data Science,0.0
+Revenue,Lasso,CourseCategory_Design,-0.0
+Revenue,Lasso,CourseCategory_Digital Marketing,-0.0
+Revenue,Lasso,CourseCategory_Finance,-0.0
+Revenue,Lasso,CourseCategory_Machine Learning,0.0
+Revenue,Lasso,CourseCategory_Marketing,0.0
+Revenue,Lasso,CourseCategory_Programming,-0.0
+Revenue,Lasso,CourseCategory_Project Management,0.0
+Revenue,Lasso,CourseCategory_Web Development,0.0

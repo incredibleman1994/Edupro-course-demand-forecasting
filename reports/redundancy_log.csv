@@ -1,0 +1,4 @@
+dropped,redundant_with,abs_corr
+PriceBandCode,CoursePrice,0.971
+DurationBucketCode,CourseDuration,0.964
+RatingTierCode,CourseRating,0.96
