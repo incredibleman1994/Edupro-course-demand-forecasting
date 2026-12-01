@@ -4,10 +4,10 @@ Predicts **enrollments per course**, **revenue per course** and **revenue per ca
 
 | | |
 |---|---|
-| **Live app (Streamlit)** | `<paste your deployed link here>` |
-| **Research paper** | `<paste link here>` |
-| **Project explanation video** | `<paste link here>` |
-| **Internship experience & feedback video** | `<paste link here>` |
+| **Live app (Streamlit)** | `` |
+| **Research paper** | `` |
+| **Project explanation video** | `` |
+| **Internship experience & feedback video** | `<` |
 
 ## Key findings (cross-validated)
 
