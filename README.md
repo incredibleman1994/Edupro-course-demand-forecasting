@@ -5,7 +5,7 @@ Predicts **enrollments per course**, **revenue per course** and **revenue per ca
 | | |
 |---|---|
 | **Live app (Streamlit)** | `` |
-| **Research paper** | `` |
+| **Research paper** | `https://github.com/incredibleman1994/Edupro-course-demand-forecasting/blob/main/reports/EduPro_Research_Paper.docx` |
 | **Project explanation video** | `` |
 | **Internship experience & feedback video** | `` |
 
